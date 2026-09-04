@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+# *** Internet Archive ***
 # don't want to be in the Internet Archive
 
 User-agent: ia_archiver
@@ -9,7 +10,9 @@ Disallow: /
 User-agent: archive.org_bot
 Disallow: /
 
-# ask indexing AI bots to fuck off though they won't honor the request
+# *** AI ***
+# ask indexing AI bots to fuck off 
+# though most likely they won't honor the request
 
 User-agent: GPTBot
 Disallow: /
@@ -47,6 +50,13 @@ Disallow: /
 User-agent: Applebot-Extended
 Disallow: /
 
-# sitemap link
+# *** Specific URL disallows ***
+# disallow specific (ghost) urls from all agents
+
+User-agent: *
+Disallow: https://hansrochat.nl/schrijfsels/over-cross-site-request-forgery/
+
+# *** Sitemap ***
+# the URL of the sitemap
 
 Sitemap: https://hansrochat.nl/sitemap.xml
