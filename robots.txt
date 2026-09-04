@@ -54,7 +54,7 @@ Disallow: /
 # disallow specific (ghost) urls from all agents
 
 User-agent: *
-Disallow: https://hansrochat.nl/schrijfsels/over-cross-site-request-forgery/
+Disallow: /schrijfsels/over-cross-site-request-forgery/
 
 # *** Sitemap ***
 # the URL of the sitemap
