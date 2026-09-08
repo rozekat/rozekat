@@ -59,4 +59,4 @@ Disallow: /schrijfsels/over-cross-site-request-forgery/
 # *** Sitemap ***
 # the URL of the sitemap
 
-Sitemap: https://hansrochat.nl/sitemap.xml
+Sitemap: /sitemap.xml
