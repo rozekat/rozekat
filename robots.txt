@@ -1,5 +1,5 @@
 User-agent: *
-Allow: /
+Disallow: /
 
 # *** Internet Archive ***
 # don't want to be in the Internet Archive
@@ -49,14 +49,3 @@ Disallow: /
 
 User-agent: Applebot-Extended
 Disallow: /
-
-# *** Specific URL disallows ***
-# disallow specific (ghost) urls from all agents
-
-User-agent: *
-Disallow: /schrijfsels/over-cross-site-request-forgery/
-
-# *** Sitemap ***
-# the URL of the sitemap
-
-Sitemap: /sitemap.xml
