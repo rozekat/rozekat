@@ -11,8 +11,8 @@ User-agent: archive.org_bot
 Disallow: /
 
 # *** AI ***
-# ask indexing AI bots to fuck off 
-# though most likely they won't honor the request
+# asking indexing AI bots kindly to fuck off 
+# though they probably won't honor the request
 
 User-agent: GPTBot
 Disallow: /
